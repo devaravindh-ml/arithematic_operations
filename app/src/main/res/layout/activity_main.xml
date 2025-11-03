@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/text_display"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:gravity="end"
+        android:hint="0"
+        android:padding="16dp"
+        android:textAlignment="viewEnd"
+        android:textColor="#333333"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="123 + 456" />
+
+    <View
+        android:id="@+id/separator_line"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:background="#E0E0E0"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text_display" />
+
+    <GridLayout
+        android:id="@+id/keypad_grid"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:columnCount="4"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/separator_line">
+
+        <Button style="@style/CalculatorActionButton" android:text="c" />
+        <Button style="@style/CalculatorActionButton" android:text="+/-" />
+        <Button style="@style/CalculatorActionButton" android:text="%" />
+        <Button style="@style/CalculatorOperationButton" android:text="/" />
+
+        <Button style="@style/CalculatorNumberButton" android:text="7" />
+        <Button style="@style/CalculatorNumberButton" android:text="8" />
+        <Button style="@style/CalculatorNumberButton" android:text="9" />
+        <Button style="@style/CalculatorOperationButton" android:text="x" />
+
+        <Button style="@style/CalculatorNumberButton" android:text="4" />
+        <Button style="@style/CalculatorNumberButton" android:text="5" />
+        <Button style="@style/CalculatorNumberButton" android:text="6" />
+        <Button style="@style/CalculatorOperationButton" android:text="-" />
+
+        <Button style="@style/CalculatorNumberButton" android:text="1" />
+        <Button style="@style/CalculatorNumberButton" android:text="2" />
+        <Button style="@style/CalculatorNumberButton" android:text="3" />
+        <Button style="@style/CalculatorOperationButton" android:text="+" />
+
+        <Button
+            style="@style/CalculatorNumberButton"
+            android:text="0"
+            android:layout_columnSpan="2"
+            android:layout_gravity="fill_horizontal" />
+        <Button style="@style/CalculatorNumberButton" android:text="." />
+        <Button style="@style/CalculatorEqualsButton" android:text="=" />
+
+    </GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

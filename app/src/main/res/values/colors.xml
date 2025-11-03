@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="dark_text">#333333</color>
+    <color name="separator_light_gray">#E0E0E0</color>
+
+    <color name="number_button_bg">#F0F0F0</color> <color name="action_button_bg">#D0E0E3</color> <color name="action_button_text">#1A5276</color> <color name="operation_button_bg">#FF9800</color> <color name="equals_button_bg">#4CAF50</color> </resources>
